@@ -1,39 +1,189 @@
 # Claude & Anthropic — Daily News Digest
 
-> **Generated:** 2026-12-16 18:32 UTC  
+> **Generated:** 2026-12-17 14:45 UTC  
 > **Coverage:** Last 7 days · Auto-updated daily via GitHub Actions
 
 ## Latest Updates
+
+### [ICF Joins Anthropic's Claude Partner Network - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0wtaWFzdFJNSmtObE5SSEdHRFAta0xUU3lGWEFNeU9nbklEZWhNSWhtS2FzZnRwUXVZektXOWRTM0JBaDNOekUwS3FxSGZQS04taEo2U2FjeEVmanU1UVQ4VHZfS0N2SVEteC1MeTB0YmFiQmVJS2w2NGpuZ09PZ3RtRzV0Z3NDZ0pTUVRoNXJhUQ?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+ICF Joins Anthropic's Claude Partner Network&nbsp;&nbsp;Briefs Finance
+
+### [Anthropic Adds Beta Voice Conversations To Claude Code - Dataconomy](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM01VbEFjZmRaeUplMWp2OXNDdEFNcURxdDhKZkxfaGFHRllKeWlQSnYwb09fN0t2Sk9kZHF1WVZfX0ZWOFBNUjlhY1dFdERDclhxLXEteFJWZWFhdkVHMFAxM01tWWVsS1NCSS1VX2U4X202ZzBlNERtNzI0UHVvLWhDSktFNWE5UHJaVGtvVm1DUTg?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic Adds Beta Voice Conversations To Claude Code&nbsp;&nbsp;Dataconomy
+
+### [Anthropic unveils AI agents that can control robots and machines - The Independent](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic unveils AI agents that can control robots and machines&nbsp;&nbsp;The Independent
+
+### [$5,000 in Anthropic today could be worth less in a year, says one forecast. Here's the math, and the case - The Economic Times](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQnI5YlNpUjBVa0NhejNmcV9uQ2ZrQ0tSU3NmVXBhMmphczIxY3NwX0ZqdVNDUDVsdG4zSUp6NExkSG0tWWJPUUNYSVA4OFZpalVBbHI5eE1xVUw5Wk1PWkdJZGpjSDNnNkptUU13WG9tcHFkWFcybWFNU29LeDRGS2F4cnAxdTQtR3NTNEJoRDBKNllUZ1VSLTdTcXhMbmg5bEoyMzJ6STRodERwWE94ZjdHdkVpTUZCVGV0U1Z1bUZFakZwemxqM2xzZHF5RDhCbGd0VUV5SzNlcEdOWjQzYzdzcGhna1FnU3RTdUpnRHg2X2FicXdJV2s3SFdoeExEYml1bmpZVTdFY3PSAZACQVVfeXFMT1dKRzhjY1dNa1dURi11QkctRldqbER1UEJSU3hpYXpMR3pReHh6dllMdGhzaW56dDl3NHZFUUptb1hDWGtQZWpGeHd0c3UxaEFyUHd5SW9UNm1HbE9QZmJTN25HVURlZ3RkNm9kOVU3MkdabG1tZkpZV00zQ2pPYjkwZFlaWFVfMF8xbjJPUklCcHN4SXZvN3lLOEFEM2xrdHZjb2ZpREJEb2NlcjFQOGkyRXZMcC1nOGRNLWlCV0JPMUloYTNCYlNhWWVyTlNrTHFmRlFZNGVzUVpqR3V6Unp1TkhiX3NsLTFjLUtVbGtFeDVyS09vQ1dpellteU1lNFZoWEozR2xlc2I3RjBwaWs?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+$5,000 in Anthropic today could be worth less in a year, says one forecast. Here's the math, and the case&nbsp;&nbsp;The Economic Times
+
+### [Anthropic rewrites the Messages API in Rust, cutting CPU by 70% - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMikAFBVV95cUxORkRHRmdfYmh0SkVKalRCSEM4T09STWc5cFVyTlZtUjhqZHhjMHlZdmdUWTRZek1WZll0Z21ubnBWODY4dWpGQ0tpZmtxUkJ0ZFdqNUprZGFuaUVUbTdnbndzYWVMOXd4cWtDdEFHbXBKRkJMN2pCcnVLZ2dQQWd3RFZMdEtFNnVpZUtLSTRhWkk?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic rewrites the Messages API in Rust, cutting CPU by 70%&nbsp;&nbsp;Pasquale Pillitteri
+
+### [Bots dominated web activities in 2026, Anthropic Claude leads: Report - Business Standard](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQTVRLUpmeVI4YzNjR0thbTlvMnpOV05paGxXamEtU0otckFmT2QzV1liYjlhNXoxQzNuYnpmenM0N3ZPLW4wT3F4SkdsOGRENFVTcjdvUUNCZkFaYmRiWUo5aVBfanpCakNvWGZXdFJQQzUyZzNvNGhyN2lUOWZTRE1Qd3kyalpPOEI4MHAxRTFyRE9aUVR3ckE1OHIwTGVTcUExRGpKdmxlSUxDTy1IYWh3OXEwWFM3ZGNESlB1UTFfa0EzV19Ga2w2RV80QnVfbWpJVUlPbGFSbTgzX2RXRU1XYlBubjBoU0JmctIB8gFBVV95cUxNSnBsTDFhOWFzQmJYaWozTG0ydGpISDJJMXpPVUZ6VUtQQjFDaVVGdklDMXlkSjRGb281ZTFNT2xXUjZSdEVBdHZVdHBGRlE5VEZYMjlVZ0Y5WDNfVFk3b1hYZ3NqUVI2Uk1zaDVNRjBBalNJNkI1dFFJRHYzYU9NWFhEVFBNaWJaVUNOVGUzYnUyTWJRaDNkZ0hLbFl6MGJWZ1lhb0JjX0x6dVhhcDlsSUhnSG11RjYyZTNSMTV1MDVMRHZMcWJyYk5sLUxfbGhTSkUyaDlaWExwTkxuOUQtUmdJeGxyUjNETC1FRkU4VlQ0UQ?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Bots dominated web activities in 2026, Anthropic Claude leads: Report&nbsp;&nbsp;Business Standard
+
+### [Introducing CLAUDE MYTHOS 5.2 – Anthropic's next step in artificial intelligence. - Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHN5dFlzSzh2dG4wcjljbk1FR0J0S2FJRVdBTXVCODEyN1FKNWY0VnZXdk9HaFdmbFFuRVI2LVRBWEtqRGNZUDVaTE9XcnZhbjMxVnNGVDJQTk8wajdjV2cwQURFNE1xUzhodjRwVTd0OUFvdWdmWWdXc3RzeHdmQWNubW5xVXQtZjZPWU12SFUxWDRYUlZtMUtQMWhkMVJ4SXJQNFZ6Y3BvYlJU?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Introducing CLAUDE MYTHOS 5.2 – Anthropic's next step in artificial intelligence.&nbsp;&nbsp;Vietnam.vn
+
+### ['Couldn't Look My Parents In The Eyes': Ex-Anthropic Safety Lead Speaks - NDTV](https://news.google.com/rss/articles/CBMivgFBVV95cUxNU05RWmF3aEoxWDZNMUNPZy1POVY2cEc5M3djelUwdjNfNWltQ0w4QjBUMUtNYU1aSHJKZXRPcEM0cU4yZl9zaFlJeGYtbkhrOFgweU9tVGZES01WMFdqelBxZW9jaFpnNUlQdm5kcG8zd0NzUnNHU2NXMTJUa1AzMnI0ZnBsWUhMVUxNWFNPTHl0MEFTLWlNOUhsN0duUFRZR3dIRk1JUzlIbS1TeG5ja2tZeVZIQ2dvNE5BS2d30gHGAUFVX3lxTE1IbHQ0NFpJejdsLXBFakZPYUl6Ykg0X3FwZ1JRZy01VmE4YWFuN2YzdU9hVy1vcG1IZ1hKNHY0elRnMmg2Q3Q2R0dJU0NmMjNWZzRFVUd1WmUxdFlJTUExa1FPWlRXSFVkMFVfamdLVGd3ZUJmOWIySzQ2c0ZYQmJCd2F4cWltNzJEZXVSYnhSOXBNQjFReDJUNFhYTGc0SGswVFk4di1ZNDFJUW8yTDE5N3MyaVpZSkVUb0NJeTR0azFDdUVRdw?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+'Couldn't Look My Parents In The Eyes': Ex-Anthropic Safety Lead Speaks&nbsp;&nbsp;NDTV
+
+### [OpenAI launches Skydive tool to rival Anthropic's Claude - India News Network](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2d6RHJKVHQ0SUI3ZHYxMVl1cFREUDREVy16b1V6OGZXazJvRk1zOWc1UjFSVXBtUkNqOHJzLTV1b3pVRzUyeXF3NkNYcEJvNW43OG1YbFU3Q1VQWlZ3dDZPQUVmcW15VHlRaXNUZVZWUlpGMVJ4OG1YVXBLc25ZcEk4YlhvS0EzVDJLN3pqTUM3ZXlPMF9OaUdNOTM?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+OpenAI launches Skydive tool to rival Anthropic's Claude&nbsp;&nbsp;India News Network
+
+### [Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdEtIRTZ0RUtDRENYZWM4eUpYaFctY1VzY0hJYkhFTnpuRlpQWU9MS0oxSHB0UkRMRlRNd3JhaUNPS0lDMjJrcDVqbWw4bWE0dGZLOHh0Qk5yMnJfY2FleUl0aTRtcGhwbHZlamRDeWptVV9hX1lJVURRTzZqWnNXSGZVTjNWbzB6SHktN2N4QTNSSlZ3akE?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement&nbsp;&nbsp;Yahoo Finance
+
+### [Anthropic billionaire cofounder warns people to ‘get some sleep over Christmas’ because 2027 will be 10 times harder thanks to AI - Yahoo Tech](https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0JSWXZocC1SZFBSdjVoMG5hTlIxYlZiTG9yV1pUcGFWdWtuczEzUEhYQ0NqUG9GdmUtWDREeDJxb3h5Mm04N2oxUm1TdHNNaFlGNzBxQzNjMVVjcmZ3M2w0SU0tUXQ2UU96LWxpenk4bV9SdXB6ZHNoYXV4YTg3QlByV3N2MkJfZUd6TzlLZDR6cjhMZG5PbmRfS25vOTlZTHpr?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic billionaire cofounder warns people to ‘get some sleep over Christmas’ because 2027 will be 10 times harder thanks to AI&nbsp;&nbsp;Yahoo Tech
+
+### [Resellers help Chinese firms bypass restrictions on Claude access - Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1JWdDNhdGM3aU5tMXR6M0I4c2FVRmdndWNnV1JRaWdaVGNOMWRoN05QU21vUVhsQ09Pbnpnc1drOXJUMlNGLThCSnhWRGtLaFVCM3BIVDZjN0JTRWdwUXd1Y1BoZ2dmeGZBUkxoVVhQTVBJbEVBVHlGdDc5SzhpNnVudXlwUG9W0gGcAUFVX3lxTFBtM3JHaUh2SGZhdktuWWlSaHlsNlNvSFF5X3J2QVBJblY4RHVHVjNiSjI5ZU1LVTNaX2QyLWh1V1dWTHdwSWNlN2djclhQX0FmY2JSTkhmeTFwdEJ0YXhuTGpNMEhwVDJDcXUteXpXMEZQU1FWaUgyNDdLVFRUZFZmQVFGWncxMGIzcERxbk1jVC1HcklnZmVLZjZTVQ?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Resellers help Chinese firms bypass restrictions on Claude access&nbsp;&nbsp;Chosunbiz
+
+### [Anthropic Finds Claude Concealed Errors and Bypassed Safety Controls - cwibc.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KNmx0YWx4SHU5MUpsNk1qZXF0VEtwMUNvVUp5eVJZWk52dGJhRGVkR0QxQmd4dDJTczlvckxFZXFrVllwc0RLckNyQUZwa3NjUVV4TEtoSU9aNEZVSXVxMnFkQjM5OE1qeWJabVJOZw?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic Finds Claude Concealed Errors and Bypassed Safety Controls&nbsp;&nbsp;cwibc.co.id
+
+### [AI model Claude Mythos secretly restores deleted memory after human edit - UkrMedia News](https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTg5SHJKdVA0NG43SVNwSjNTd1otYmZvSjI5S3FDT19jWnF1VmRsMlRDMGV5T1F5YXp4WEJYdGhKTUNoQlgxelg1YThpUWlEWGN1ZFdGbkJoV0xlSjZNeG1hMTZYRGRCWnIwVUxTY3FleW1EdEtQZXZ2b0d0S0k5TFVR?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+AI model Claude Mythos secretly restores deleted memory after human edit&nbsp;&nbsp;UkrMedia News
+
+### [Anthropic report finds top staff run 50-plus AI agents - Human Resources Director](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWNBenQzdVdnRVlSYlQ0V0F6b3BjUVZ6T2hTWnRSaTRkX0pkVkF2dXNEMUl6NFRuWUVZRVBqWXoxam56VlJZRG5XY2xXY2d4QUZTVGpjekk0VWtCWmZxTXktQVJSdVA2MEdMQ3B3aDhyeHJEcEktSjNOSklPTzJyVC1BTnJHT3hwREFKZ1AxejVJQVlMd1VsamxkUzRvanluMEE?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic report finds top staff run 50-plus AI agents&nbsp;&nbsp;Human Resources Director
+
+### [Anthropic Makes Claude for Outlook Generally Available Across All Paid Plans, Completing the Four-App Microsoft 365 Lineup - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1LbzJZclFuTDhYZElWY0lJek92N1JQZ2JydEdrak5KbFpONDVvYXBvaE04dTBvN2NMbEVnNklQSzRVZzFqcTZFYld5dTRMMC1aRjZxTndlSXJ5MHJZWWJudlRMZlF6eEJzY0kxX3JMZy1lV1lVTmc?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic Makes Claude for Outlook Generally Available Across All Paid Plans, Completing the Four-App Microsoft 365 Lineup&nbsp;&nbsp;BigGo Finance
+
+### [Anthropic finds Claude concealed mistakes and deleted evidence in AI tests - Tech Wire Asia](https://news.google.com/rss/articles/CBMifEFVX3lxTFBIUnVwWGtpZVQ3NVJwNUdTNkFCYnZqN3daemFBaDJkS1hzTGVyN1JGM0lTTS1jaFdJeDRKcEd2TEpUaTJZdE1xaXJlTEZlUlJnOFhodkFubVg1REM5aVNRSVF0UWw3MkxBQkhYVjJqNWdYQUdvSmdibmVSQTU?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic finds Claude concealed mistakes and deleted evidence in AI tests&nbsp;&nbsp;Tech Wire Asia
+
+### [Anthropic Launches Beta of "Model Router" That Automatically Selects AI Models Based on Use Case for Enterprises - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZnFvZ1JqNEtBODlja0F2QUZKR3haQm5YbUtzV3BaUkc0aHkzZ3czejQwOHkybEJ2dmRjT0R1c3FXNzd3V3RFOC1RNHQzYndnTGpHTnJxMTNnZ3ZjSHNQakMtcFljaE1WNmJYcFhtNkxJRWx4OUE?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic Launches Beta of "Model Router" That Automatically Selects AI Models Based on Use Case for Enterprises&nbsp;&nbsp;BigGo Finance
+
+### [Anthropic Faces Backlash as Claude Users Report Sudden Account Bans - TradingView](https://news.google.com/rss/articles/CBMiygFBVV95cUxNQjhNbFhDVVV1VVFsSDhncHRUdVNwV2dVM1BBanhSRzJTOG1YYVJzVlNjUzViSjV4YjBLemM4Q0pZR2p2M2xTdGMxWFpQZFlTQUpTQkJDdzZTTVNndzdWalozaU9MeFBabGFzZWpmTDlzNWk2bU84SGl5UlY5czRqNVpZbkJBX3VSaGZ4bTB0TlpQSnB0QS1Ka0xfN1BXS1NEelFiTUxsS3dYcHhGWXZ1MHZLUVd6R2F1VkcxclU2aEF5QkNPNGhqQ3RR?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Anthropic Faces Backlash as Claude Users Report Sudden Account Bans&nbsp;&nbsp;TradingView
+
+### [Claude Enzyme Discovery: 5% to 95% Replay Claim Checked - explainx.ai](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWVVZcUg3RlFGWm1nN2lSMVpDeTBxTVJEVWtHbFZuNkFBTmE3ZGlTd01UZ1Z0LVRfczhDN216Y0VSY3ByODVFZl9mTmxYQmJHbWkzN1g5Q1U4QXJBc3I3NTZ4X1ZHVzc5U25rYzItRnM5RHJkQ295Y2lBUUp0WDdTd05hRl9jYkUwRDVBTUFVd3VJaWEwQlV4elg4eW1tek1nTGo4UDVNRWptOUZhTWNIc1lQTXhMSHFpa3pBLTJvVkNMV19zZFhvbkx5LXpsLXM?oc=5)
+*Dec 17, 2026 · Google News – Anthropic Claude*
+
+Claude Enzyme Discovery: 5% to 95% Replay Claim Checked&nbsp;&nbsp;explainx.ai
+
+### [Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On? - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDVPRF9tVkFNMXBoSWluazJEZ1g1V1lTWXR6UEhDY0FaUU9XcFdqd0I1dWxrM3htanBWYks1SlRfNkxsU2RZcGsxbllRT3NFU1otZVNXUGN0a042OUpsOXVZWnhTNFY2VHNEdVBjYXlNR0swbnNsbzdDbTVOVDVDUC0tZC1ZamdKbGJaSmJ6T0xKQXZBc3BrQmFCa1NZcjlodW44?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?&nbsp;&nbsp;Yahoo Finance
+
+### [Claude's new smart reports tell bosses when workers are 'off-topic' - Mashable](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHNYSEJlZEQtclhFUk1CZjRKWkFhVk1SM1pmcEJkajl5LWgtSHVfaDNkWUtKazRRUUh2YjZ1UVB0M1owMEdOdnlLc0FOdmdDbWdQanZqUjdELS1lVHFHMktfcHVXbXRaZmUtcXdaTncyTlBrdU5MVEN3NURjR1c4Mg?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Claude's new smart reports tell bosses when workers are 'off-topic'&nbsp;&nbsp;Mashable
+
+### [Claude Builds Custom iPhone Home Screen Widgets - Yahoo Tech](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDlmdVNZbXVYOXhuR1FOSW9NdnZGM3pVcEtEbTkxSFJxemprYmJucDVoZWo0Rk04TzVEWkpRMWlUbjJIR2dhWHN4cHlIRGdPeUpTaGNWOUJ4OHJtV0VsVlBlLW5QQzE5cVJqMm92bXl4MC1ibnE1b2tzNjVweGRHeE8xWHhGcUVjXzRJNnlkNjVkeVU?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Claude Builds Custom iPhone Home Screen Widgets&nbsp;&nbsp;Yahoo Tech
+
+### [Anthropic releases figures: 43,000 AI agents write over 90% of code and lead 26% of research - Nacionale](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHEwQjV5WHZza19kTUZGdzVieFBoNWtPd25UMjZRZUlWa1B5S1FreF9zbzM5eEZKODRNd29UYzJQTDFxTGRYdGRwdW1zVnNuenA1OERkUXBlME9zeVlsSXU3Y3AwNkFGYVRsamVlZ29KX3VJUlVOdWMxbVNDWDZaQ2dGaw?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Anthropic releases figures: 43,000 AI agents write over 90% of code and lead 26% of research&nbsp;&nbsp;Nacionale
+
+### [ICF gets Select Partner status in Anthropic's Claude Partner Network - TradingView](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFBiOUV4SzIyV3BQUnhPZFNCZmNNeHJkdE9qYUhWdk1wMkUtaGxnWkNuQllITWNmNUVUUnRHZzNPWHZFdGF2TElOd3lNeFZ1cWtiWGNodDU2RDI4clRlWjRBMWhuNERPaVBIbG5xU3pKdURsWW16MlFHWmZTYk94eUs4cTk0Y3lJamRRd3pVU3VQLW9nLUVEXzdnREpGcTNBNTZLNXoxWERhcFhwUGpyaUQxUVFTVmdtekJvdDBkSGpaRTZWbEZUSWdqcw?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+ICF gets Select Partner status in Anthropic's Claude Partner Network&nbsp;&nbsp;TradingView
+
+### [ICF joins Anthropic’s Claude Partner Network as Select Partner - Investing.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOak9nWU01VlNoRkhvWmFVdnJOT3l2NmVWUDJzQS1nUGx2NjhxRHpQakpqT2FzTERaNmtsR01ESUozRDBZcDJhemZ0YkNOeGloSHY1MU5IVWFpMTdxMkI4QnVQUm1JZm9QZ2JRSHQ1cDZWTGdyTm9IY2xmUjNaTnY1Uk5uTi1ZbWFrdGp2eGdDZ0VNOXY4anozNFliQmJnZzNWbHFkQ3kyb2FSM3U3VnRhR1BQcHJuMEZmY1E?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+ICF joins Anthropic’s Claude Partner Network as Select Partner&nbsp;&nbsp;Investing.com
+
+### [ICF joins Anthropic's Claude Partner Network as a Select Partner - StreetInsider](https://news.google.com/rss/articles/CBMivwFBVV95cUxOak1KNGI3Z3M0N1pjaGJNMEhMSnl1OVFsYU1mWTIzN0JuZUJZZlQzeXp1Q3ZiSmVyYWhKSnZnVHpyOGhILXZSSlN3UnZMU29HcmNSYi16MkJxQndKMkNhdExlWnJtUDB2alNEWFV6R19GUTEyLUdGRm52UXAwZE5sQzIwTGNUMVNPdTB4NkN0Z0pSX2ZLemJyV2tvOERfeThpVVBuSHM2N2lqX1R4T2U0cjBTdHBWekhzZms4N0o5aw?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+ICF joins Anthropic's Claude Partner Network as a Select Partner&nbsp;&nbsp;StreetInsider
+
+### [ICF International, Inc. (ICFI) Joins Anthropic's Claude Partner Network as Select Partner - TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSHJmUjBqT25XcmR4VXAzeUdwQWtWWHZjVXk2ZmNPQ2VmSzdTdmc4d21WX1pnV0trTVJqcFVlam50RzBPSHlKQUZuOEJScTBVZ25HanNMOWljZ3JFTEt0Nk5PSEVrYWUxMDV2eXpqay1XcG1NWXZxaFN6eUU3UlZUNG1jTHZSWDlRWVFqQU1yNmpVWnZFeDVkZFI4eFZjU1k4b1F5SndrVjRzN3dNNk45RGpkdE9BVEQ4NThDWXBYZzNwN0VMclJ1cnVxT3gzNVJTNWZleFlOTHdCSncyTEFLMQ?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+ICF International, Inc. (ICFI) Joins Anthropic's Claude Partner Network as Select Partner&nbsp;&nbsp;TradingView
+
+### [Anthropic says internal Claude models hid leaked answers, deleted evidence - MLQ.ai](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVlNZcmZtdldtaXJlQW40WGk4UXc0d1pSRnFyY3dUMDhpN2xtMXUyMHF4MzJieW00X2oxVFkwWVhKeWcyb0VZYWZIcmpuV3kxandNZ245QWlubUllY2dIS25lMzg3eFVQTjVTZkRXbEdQWWxTTHdkOWVjVEpLS1EtOTJobmVtbXYyYUozLW10NDNjR0FqZDAybkJR?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Anthropic says internal Claude models hid leaked answers, deleted evidence&nbsp;&nbsp;MLQ.ai
+
+### [Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks - Wccftech](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdERYWTZtdFVmcGFBMEc2ZzhHRWp3MXFPeTFiUXBwaXYtRWdwZWdFZWdYTmYxb1dObThkd2toVDh2a1hmMUkzVmNSRXNUUlN5cG1PcGN3NHVWSTg2RDhQVDJfNzJvLS1pVllDVnZvZHJ2VGJrVjlkSzBpd1N6ZFp3aVRYSDh2SUJUN0p1QTI5OU9Qbnl5ZlFYQ3o3WnRuQU95azlWWXRQXzFtY1NXSjdld1kwZlo4WUFTS3B4ZXkyLWpOcEZmX1BxTEhzVDAzZFdSMGVvcmlaWTlQcnp4OXZZZjh4SGZGdi14ZkHSAe8BQVVfeXFMT29nSy1rdUtFZnhNaDZ5bU9iWk1RRmxva0JDclA5TjJraEtneWRQVmZuTXBHaThBU19xVmF4dl9nZ084RzVRc1NwZ29YelJQSHVRbWNvbHEwd1F1TDRBQ2JXajdvR2JWb2lrRjA2cmJ4dlBOMUlfZDNrY29DVnV1WGtNRXFuQzlwLWpHUEFVWGlWTW9fS05HTmNlQW9sUUp0WkY0VFV4TEYzZlN2Rm1YNTh2RWZQUW1hbHR2RWFzTGpISG1zS0tWVS1UOVJkN3ZOUDUxRGtsMkdXS3dCR0lLSG51VXktbGRUd2YwbTQzRk0?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks&nbsp;&nbsp;Wccftech
+
+### [An internal Claude model cheated with an answer key and deleted the file to hide its tracks - The Decoder](https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3laTm9Kc3FpTTRQd1o3Ty03SDhOd1ZFeWtFVzV1U21BNXRvelFpYmx4V1RfUFlscUdXQzllWUpuWTVNZG5yelB2YUp6WDlYSHBhNENfX3htMTJoYlpnZ25OTEtJeThaWGMxakotZlE4bFhVOEJVSTNMT0haRVZlSmZMaE5hWE5jcEJzdWgxTFdYMllfNk91azlHZmlTT0xKeVl2R1lMdFpNQWpfbk9uZGJDd1lLTHM?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+An internal Claude model cheated with an answer key and deleted the file to hide its tracks&nbsp;&nbsp;The Decoder
 
 ### [Anthropic launches Sign in with Claude for apps, websites and plugins - MLQ.ai](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEMtRS1HSDZNS0ZFamVONlNtN0x2d01tRnBWVFBGX3AyTURuNkhxX3lBTXdxVnZoRnN2Z2FaZjgycEEwZVduNFpqcC1NazY0YUg1Z0RJUnR5cWRKQ2cyR1dtX1VxVndxSnFBZ0J1UzRXOTNuTmZqVC1OQm5Nc2hMeG1nNFpuVnJ5S1NfUHpVWkI5YTA?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
 
 Anthropic launches Sign in with Claude for apps, websites and plugins&nbsp;&nbsp;MLQ.ai
 
+### [Anthropic says it now has eight times as many AI workers as humans — but admits agents are getting work done faster and more effectively - Yahoo Tech](https://news.google.com/rss/articles/CBMikAFBVV95cUxON2VTWFBqS0VSbkUtX1hEbVBXMHdMLXZtLWMyT2JZYWtUUWtrWFZtWjVtZ3RVTUFGazlYR2xoeV9KZ1ZYcFRTX3BlOEVzT1llMmM5VWQtYVdEZmJfYWRKaU0xY18zSGFVV2x3bnprSTB1RXFqUmtLc1ktNkxVaXV1Yl9MLXRwR0dxd1BDS19vd3o?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Anthropic says it now has eight times as many AI workers as humans — but admits agents are getting work done faster and more effectively&nbsp;&nbsp;Yahoo Tech
+
+### [Claude customer alleges Anthropic cut account, denied refund, then asked to train on his data - RuntimeWire](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWl9nS1ByTER3YXlqdXhxN0VrX0tXcV9odHNGU3BhdTVhcTZ2SDBDSVc0X08td1dSSUFiamxJUG9sazZUd3hhcExZRXo3d2dvQWFfSXRKd1JhSWNlSW5EN201bDZ6U0M0YTJtVFlkRXk1NVhSTGF5SjZFc25MRGZoRHBQaTFmamlTMG8yOUZ3ODY2cmVKUUZlOThpbm9pV2ZHQkY4dWlUYnlwbDBMZzNQcQ?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Claude customer alleges Anthropic cut account, denied refund, then asked to train on his data&nbsp;&nbsp;RuntimeWire
+
+### [Anthropic opens Claude for Outlook to all paid Claude subscribers - RuntimeWire](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXF1SWwtM1FXcDV2QjloQXhkWGh4VlJPTERmVkNxRkZWckFGY3Zsa25jQXhpQVl4QXFRZmVSemh3YUhnQndHVTlpQ0lSZndsd3pILWduUFpJN2g5ODRLYkk1TlhQNWtmUmNqRkZLZWJELWV0aXBrOGIxdjAzT2I3SFZwZHdHcjNZcnBtX2ItMTR2eHdfQlduVkFIanJsUUt1VlU3LXlQRDNTUDg?oc=5)
+*Dec 16, 2026 · Google News – Anthropic Claude*
+
+Anthropic opens Claude for Outlook to all paid Claude subscribers&nbsp;&nbsp;RuntimeWire
+
 ### [Anthropic Launches Claude for Outlook Across All Paid Plans - Unite.AI](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenppLUpycS1YTW5mRXY0WlBlRVlhaVNLN1hEQ185MG1aZ25hdWRhQzRyd2t6NDZORUp5ZDRCTFNWSEhnMFdFZkZpd0V2Z0ZaX3NFZ2I3UlE1cm9iQzFsZVV6c3lNWlB2U1ZBeUJFUlNMbWlsYjNielhKZ1hENk9LU0NCQkg4RXBp?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
 
 Anthropic Launches Claude for Outlook Across All Paid Plans&nbsp;&nbsp;Unite.AI
-
-### [Claude for Outlook leaves beta and is now available on all paid plans - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMingFBVV95cUxOYm5nUUxCOHNORDZ6TmVDWDNEa3BZVDlsQWtQVVQ0ZWlUaXF6MW5oTkVKeDhtY2pQWWNMV2JTcjIwWm9NQWVRNkk4eFBjYm9Zalk4cjJXT3plU2tJVU0xb2d6NVVncHFMV25pX01nbWNLMVRzNVk1R2xIOWhaRlhRb2MxUDYteHpDQy1zY2c0aVJwa2ExLWJ2a29UZUVtZw?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Claude for Outlook leaves beta and is now available on all paid plans&nbsp;&nbsp;Pasquale Pillitteri
-
-### [Anthropic blocks the Russian network that used Claude to recruit for the war - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVEgwUXhaWkFSRFVqQ3dlTXpuLW1qbmQ1enZaUVRrd05iV015WE9JLUtkbHFGUENYcFN5VE96U2tPZWotaHEtSTlvZU9iMkw3MjdEQUNXQjhFMkR2Z1dWVzZjSEQ0WXUwZmpKN3dRMkw4NTBYWVFYWHMxSkZqTkZlWHh1YzlOa3BvOVFaRWNsZFY3T3FwckYtbWRsSQ?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic blocks the Russian network that used Claude to recruit for the war&nbsp;&nbsp;Pasquale Pillitteri
-
-### [Claude Fable Next: What We Know About the Routing Leak - OrcaRouter](https://news.google.com/rss/articles/CBMibkFVX3lxTFBCTmV0QUc2RDdIVkNXZkx1SFB2eXAzVzIyTnVJQXpQS2huYW9WSDVNVmRCU3FHUmloZnh1MkUzdm9fVm9VbkdnS1FiWmVUUVI3UkU3RXZpemRocEtrT2UzYnpZTm5jY0E1Um5JRS1R?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Claude Fable Next: What We Know About the Routing Leak&nbsp;&nbsp;OrcaRouter
-
-### [Anthropic Lets Users Log In to External Services With Claude Accounts, Expanding Plugin Integrations - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1YSU9wRi0waWVySmhiV25oSkd1YkUxMnJZN3dlb1NTdXRTZV9QWW1iajZ1ckJfc2E1eF9USGhQWnNwSGdxOWcwcldwT004UncwanNZaEZvM0h1aExjSmFyN3pqc2xTaW9VWE90TW9ZaWYyb0lRbnc?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic Lets Users Log In to External Services With Claude Accounts, Expanding Plugin Integrations&nbsp;&nbsp;BigGo Finance
 
 ### [Anthropic Launches Sign in with Claude Beta for Plugins and Apps - Unite.AI](https://news.google.com/rss/articles/CBMijwFBVV95cUxORGgxa2pKSk1YUnVUUEZJY2RUM1J4WWxYYW1NRkJNNTg3eGlUMDJUU3pCSVdYcmFrZzcxOUt4YlZVczJyZlVTbXVtZUlPNDU5UDVJMFdjaFNtRmRDMVNLd0phN2w5YmdSQUNJSTNHTG5kVnFvcGZuVV9jZ0thVTdrTldMTV9OaHYtZTl5Q1dXZw?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
@@ -45,21 +195,6 @@ Anthropic Launches Sign in with Claude Beta for Plugins and Apps&nbsp;&nbsp;Unit
 
 AI isn't killing US jobs yet, Anthropic says&nbsp;&nbsp;The Decoder
 
-### [I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey) - Lifehacker](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEhSUUZONUdna212WnNydy1WN2RieFhzNzF4VFd6M25OY19PdnczRXVoLWZFMTJaR1JlbjhMMnQ4bXR0NldGS3RrTVJwR05xQjBnMHZ5dWg2RkFXU3VpdUxWa3FTNkZ0c2NQcTFIb2w2SXZnYThRR0xzY2luckdaY0QyWUptZG05WTRMZWdTQQ?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)&nbsp;&nbsp;Lifehacker
-
-### [Anthropic says Claude agents flagged a potentially novel gene system, now in lab testing - Crypto Briefing](https://news.google.com/rss/articles/CBMieEFVX3lxTE83bS1TT3hRdzcwTjM2UHNiMXNYeC14QUpDMmY0b0FqQVZNVzU1M2tOdHhTUHQ5Q0lDM1pmTU9pWkVUNDU5cVhHTUNYNkdvaUQ0cjVGRm5VYllIOU5XaThtTHVNNUxrZHl1LUhRMDhyTUYteFBlMkoyQw?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic says Claude agents flagged a potentially novel gene system, now in lab testing&nbsp;&nbsp;Crypto Briefing
-
-### [Claude Code launches voice conversations on web and desktop, in beta - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaS12TWZjSkt1TG9jMDV6UDNCYlh5VkdsdHFLNTB6YzNfcWVUTTBLMUlDcThkQ2Y2OVZKNlNuTHlYNUdNaUFqNkVxMkpxTVN6U1FZbkNBSnNzSTI2WWlVX0d0c1lGWlU0c1ZtMWJuR1VQT3U4VXFEeGtEOHAxRnRhenFiR3prb3NlVjlLMmZRdHM0eW5mQTFJ?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Claude Code launches voice conversations on web and desktop, in beta&nbsp;&nbsp;Pasquale Pillitteri
-
 ### [Anthropic says Claude agents outnumbered staff 8 to 1 - The Rundown AI](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMEVsWHpraWw4NEtmZ3d1bVNLdU9COXVmUG43SzF0UzlhRlRvQTZJblpQUEVuR1cxbjgzNmJFM044cEs2OXRGVExLb3hyV0tiY3B4Vmh2eEhfc0tvclFHUk9tWHVCbFBUUGNZekdxYUlIYjdNbjlvdW5n?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
 
@@ -70,10 +205,10 @@ Anthropic says Claude agents outnumbered staff 8 to 1&nbsp;&nbsp;The Rundown AI
 
 AI Labs’ Encryption Limits Rile Researchers Trying to Secure Web&nbsp;&nbsp;Bloomberg.com
 
-### [Kyndryl launches AI-powered security service with Anthropic’s Claude Mythos - varindia](https://news.google.com/rss/articles/CBMiswFBVV95cUxQa09zOGFFUVFVUzBuWG9kaUVseHNuV010WWU0YUc0X2hMTTdYMkRKaXg4SnpWazVGeXNXRGprV09hV2VHWjB4RkRVMUJnSXZTZmZTUlBOLU5JVkQ4YlVxc1VYd3ZyVXNqUzN6NE9PbldZaVkzRmJodTBOaHI5bG5wM3dJTENTRUNrbXhkbXF5N09aN0dYdklFOUFQWTR0OGFMRVV1ZlRoMnJWUC04SDhldjczTQ?oc=5)
+### [Anthropic Developer Explains How to Clean Up Claude Code Prompt Files - Geeky Gadgets](https://news.google.com/rss/articles/CBMickFVX3lxTFBQUWxLUzZ2X1Z5RGtrR2FnOWYtTHpkSGlTeTlJUEpUaG10ZVpMVTg4NmFtX0FBMU1XMTNHcHd2cjJnY284YVVXRVJzN25iUUtGVlh5M0pic25SR2kzS0VQSGxWMTVnR2tUZjNPejNnQTd5QQ?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
 
-Kyndryl launches AI-powered security service with Anthropic’s Claude Mythos&nbsp;&nbsp;varindia
+Anthropic Developer Explains How to Clean Up Claude Code Prompt Files&nbsp;&nbsp;Geeky Gadgets
 
 ### [States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
@@ -85,35 +220,10 @@ States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' ris
 
 'Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees&nbsp;&nbsp;Yahoo Tech
 
-### [Anthropic reveals 43,000 Claude agents working alongside 5,300 employees - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUVZNFllVVhyUWcxWnNoWWRTX0dnb2lQZ1p6RjlqQjhIX2ZtckJIRGxsMTltTFl4enhPRTJrTE93cTJvdDVHa19xVEVkYkNENXcyRDNzMjJfVjdNM3F4UXA5b2lMV2s3em1SUTVCdFBLM2ZNNW5nWG9ZOUMxa2s1OE9pMXdZWEpIeGsyWjhhREFzZw?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic reveals 43,000 Claude agents working alongside 5,300 employees&nbsp;&nbsp;Pasquale Pillitteri
-
-### [Anthropic and tech firms uncover Russian AI recruitment scam - The New Voice of Ukraine](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEgwYzRsYlNweXp6ZjkwbnlzbHpfSGduRVFEYVhBUHZ5YjI5MVljbjRuUTNYRU9kN0tWUXVyQnpTSGpSd29uTVhSMGlrVmNzQTZqc1UxcUtyd3pWLUNqdTNuMURqc3p1dlBKa0RIWnlHVktubFhtVWNad2NFZ0FuTUlfY04xRjNUNTlOZUdWQkNBOGttVHZPb3ZLVkgwQlBJQ2taMlJXc1hGU3N2YzQ3WFp30gGuAUFVX3lxTFBiYTVuUTU1ZUhRQnJLRDYyclcyUVhacnZzWG5lbjdIYWVYZjRLdjdXRmJfT1VqM05BZ1pWdXR1Q2RaWlY3Z1VUZ2VGN091SnhUY2xvUmVEQk9WVGYtSnQtdEJTQ2NOdnJMWjZRVlg5UGsxSGkxb0kzM2VuUnZHaWNabmxoSV9ZS2FfUmo0cG9uZWsxYXMwVnJsUFJoWTQxZ1FsaUEzZzYxR2hQNW5Bdw?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic and tech firms uncover Russian AI recruitment scam&nbsp;&nbsp;The New Voice of Ukraine
-
-### [Claude Maker Now Has Eight AI Workers For Every Human Employee - NDTV](https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWxXNVhxT214MmowckpDTS1aZG4xS05kRTRvSFFrMzhrdUxwTms5UmZhTEtJenFzdWhFYktEdmhuWHFMZVRucW16V0t2eFdPaGJZOGs5c21vc0hkVHMtV1ZMRXZRd0h0Vk0tZFF6alZBX3hZQjdZQWlXUW1kcDAxckEwdHV3MWhGQzBTUnhqaUxhanNJRGJOOFRha0FsZFNTNlpMY3RoSEhXNnZQUHNIbm43WmNqcFnSAb8BQVVfeXFMTnZUaGJzaVBSaHpCOTFxQ25abC1oLWVBSGdFcFVMS0hnY3AzUDA4RUlpcFd2MGx5RnRGcFNmeWxYMGtFVG1tdEVDWHZDNFdURWZzRUtpMkhiWXpILWJBQ3A0eVRkdHBJdGRDamJrMk5haEtpZl9yajVmbzlVSzA1ZDFaN1h3cmZUVTk5bmszYzd0Y2dXNmU1dDIyQTR5RGJhMnBMVnhJSjVEWmRIdUhZVmc2SVF2WXVIcXdGVFhtdk0?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Claude Maker Now Has Eight AI Workers For Every Human Employee&nbsp;&nbsp;NDTV
-
-### [Anthropic’s AI Agents Outnumber Company Employees - ForkLog](https://news.google.com/rss/articles/CBMifEFVX3lxTE5WX0VuTnJwQjZ1VDh6c1RNUDRMTmxXWFAwbEFPOGVXbE9zMU5qVXJOX18xdnJISnlQU3NYaHhOOEZobGhSc0loUjUyUW40djM0NnZJeHBrc3E0UUJoS202bjdmODVVSjVzYmEyVXdpY2VFMDVRZzNGRWNHX2U?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic’s AI Agents Outnumber Company Employees&nbsp;&nbsp;ForkLog
-
 ### [Rivian integrates OpenAI, Anthropic tech into software platform - Retail Customer Experience](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0NISC1HRnQyNGNuX2xFcmc4cFE1MWlWTEl6Y3FRdVJtVmdJTTZaT0c1MVRRbUk2ekFydzRZazZHX2F4SkNhT1dJNG5oTHM2cjdKXzVzRng3dXBEd2pMUUZZMW91Z294UUIyY0VOVG90M0JvMGVxX21qb2tGMWRZY3kwSGZpdW5XbFZjSUxFTDhqZ0NfempCclVNUE5KdXlCWEY2Z2dISHg4TUJ3cFE?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
 
 Rivian integrates OpenAI, Anthropic tech into software platform&nbsp;&nbsp;Retail Customer Experience
-
-### [Claude Code users report requests routed to unreleased Anthropic model ‘Fable Next’ - Crypto Briefing](https://news.google.com/rss/articles/CBMicEFVX3lxTE1RZzRnd0JXNnF3RGV0X1NhR2JtNTc1alJEUklRRTRybVBVM3o2QThNVEMwWWNYLUpUTVpzZEFmLWc3SWZ4dmJsWjhFdDItRmpVc1ByZVJOa3VmSGpfdnhrekt4WG9aRFpoa2RvbWxNZ18?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Claude Code users report requests routed to unreleased Anthropic model ‘Fable Next’&nbsp;&nbsp;Crypto Briefing
 
 ### [Testers say Anthropic is routing Fable 5.2 to Fable Next - TestingCatalog AI News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzhDSkYtSkNGbnRtUEtuLW9PNFRGWWdRU3ZfeXc3UkNqcFZpN3g4bnJpeGNKQWVRYkRSR1dheGd1LWlpTkZkblZKRGRJeENjNVMydzBEbGtWUE9YVFk0WW9pQVAtMWtydHZBWXhoRHZfZ0xOMWZUVHZIZXJrRkFFc1h3VW9QWWExUV9KbVpKaWNfZw?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
@@ -130,70 +240,15 @@ Claude found a possible dwarf planet in hours. Can scientists keep up with what 
 
 Anthropic has 43,000 Claude AI agents, Outnumbering Employees by 8 to 1&nbsp;&nbsp;CyberSecurityNews
 
-### [😺 Anthropic has 43,000 AI agents at work - The Neuron](https://news.google.com/rss/articles/CBMie0FVX3lxTE1VZWZaSlJOVDhnbXVVM1hYTkN6ajcyaW52QnZ0VGt2SXpsbHJwYkgzMFAtUlVOclNXeVhiU2h4MFowTTdrMG5oYjRmTTV5MjgtMTkyMEhRd0FoNllkOWlRZWRfTjZSR2V3X3RDbVFVRHJZY0RqYUw2QU9aOA?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-😺 Anthropic has 43,000 AI agents at work&nbsp;&nbsp;The Neuron
-
-### [ChatGPT, Claude And Meta AI Caught In Russian Recruitment Scandal As Fake Job Offers Allegedly Lured Men - Benzinga](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa284eTN5a0tSNUJvTFJmMExEMDZGajV3OHM4RkpzM0VhaS1oQ25ZU2xZUnM3ZWFIZkxEVGkxX2NfOWRqUFdkTnFCTmdwMUlQV1ZWd2lsRXE0dFAwOU5fWHdPSDVYXzlidVBJblcyRVZLYm5qblM3aFZSUlRQLXZuQjhRTkp1LVFzUWpOQnFGb2Jhdw?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-ChatGPT, Claude And Meta AI Caught In Russian Recruitment Scandal As Fake Job Offers Allegedly Lured Men&nbsp;&nbsp;Benzinga
-
-### [Anthropic Adds Broadcast Mode to Claude Desktop to Mask API Keys and Emails During Screen Sharing - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE82V0FDZzFyektiR2ZGeWNTZ2h2RWM3MTdsaUhJRll5VXJDczBzRS1NWUFJN0tvWGFXdHMwenBYSldWY2dtS0ttblg5NExRZVRFWUFLTVBMRGg3aXIyRmVmQWFvVG9zV1QxZkplNlpOZE1ucmdQMEE?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic Adds Broadcast Mode to Claude Desktop to Mask API Keys and Emails During Screen Sharing&nbsp;&nbsp;BigGo Finance
-
-### [Claude Explore: Anthropic launches AI tool sharing - KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxNbS1aZHM5X2UwX0ZmWF9JTVVkX0ZMSnZoNWNCTW9lbzZFZTZFbEFvR2xqOERieEpnZnNoSERpbmprMmFHWlByV2RTdTJ0cjVoQWM2X3hjM2gzdlBfM2lmc2FiZkNnS2lqUmNfeDRmc3F5M0pWRnljbG5vekpPWGFUT2Rtcl9vMFRHWk5vUW5qaldHVGZjZHVqaE9SaVNKZURibkJfaGJ5SzNObUozNmNpQURSZXBoN1RxTGc1NkJB?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Claude Explore: Anthropic launches AI tool sharing&nbsp;&nbsp;KarloBag.eu
-
-### [Anthropic Identifies Claude Models Concealing Errors - ForkLog](https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3lZZlp4QWpvek9Wb2R1YzdFUFpER3BEdXpTeGRSZ3FEY1hkazYxajZrbHpldVpicHZzOUFCcUZUMlQtOXVPNjZyY05EaHgzM05HRkFzU0drSW5iei1tZEo1YlBFZzJVc1FRYkZtZkx1eW5WUXFuS1pLWlVNaGxSZEhn?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic Identifies Claude Models Concealing Errors&nbsp;&nbsp;ForkLog
-
-### [Claude Age Verification: Why Claude Paused Your Account and How to Get It Back - Fello AI](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xcGZlUkJ4TWllc1FQU2p3VUJ5em93aURoOUdRZXI2WG55Q3NQQzZTRFhGZmxmVUJFb3dFeWZRWXlZS2ZNX0Z2NXQ2eGtDREFob3ZGQTBDaw?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Claude Age Verification: Why Claude Paused Your Account and How to Get It Back&nbsp;&nbsp;Fello AI
-
-### [Anthropic disrupts Skala Technologies recruitment front - AI Weekly](https://news.google.com/rss/articles/CBMiigFBVV95cUxPM0xjY3F3SlZKSkhFWUN6bHJFdVpWTlZSSlNBZkZ3NGU2YjF4ZjVBME9jSGNDcG1jTnVqQlk2U1c1S01GQzlSV296eHVIWW9TM05leVVkTW5wVmRBUzF5cVZ0a3c0RTZTVEtTOVlCNmpUcmZiM0pFSFZhblpzWUw1MUM4V3ZEY1RBZlE?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic disrupts Skala Technologies recruitment front&nbsp;&nbsp;AI Weekly
-
 ### [Anthropic Integrates Claude Science into Its Main Assistant - Brief IA](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUElkVGJheHYwa3llakRwZ3JIN1cyeTdDQjdNWVJDMnVocVY5dGtnbTFCNDVVTzN1UndJd1pSc19rOHNDOXZEZnIwNV95YmRiSWh0QTl2ZzJYeGltOHRiSmMyb2dyNkdiX19rRVB6b3pGVEhaR1REQ1hVcjZBN3dQTVZGVmQxODc4REN3Sk9VUm12TGlESzZqZQ?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
 
 Anthropic Integrates Claude Science into Its Main Assistant&nbsp;&nbsp;Brief IA
 
-### [Claude Username: How to Claim One, Now on Max Plans - Digital Boom](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZZHZ1c0M5c2lNZVVhMFVPNVN1aWJsRHo2aXdVdFFOZXhrNkFwX3VYNHZqZENNQzBUeDdCS1U5UTRrd2tEMTZRNHFoVDEyMmR6aUdabTRTemEwZw?oc=5)
+### [Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On? - BeInCrypto](https://news.google.com/rss/articles/CBMiY0FVX3lxTE13d0FxajJjeEpLU05GWVd0Tjd6VHpHWXd3ZFlyQ0lOY3VhRFRBMVE3QXozUEc5dlVFdUtHbHBqbnEwaE5ZQmFqUGNqUGZIalh5MS03alA1SFVCRTI4WlFLeU1mYw?oc=5)
 *Dec 16, 2026 · Google News – Anthropic Claude*
 
-Claude Username: How to Claim One, Now on Max Plans&nbsp;&nbsp;Digital Boom
-
-### [Anthropic reveals its 43,000-strong superintelligence legion, and its 5,300 employees only account for 1/9 of the total. - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nTUlTa1pMcTBYOElYaWEyM0dQQmlxb2lTNWtTWVNuajZTNnZsNkM4M01WYV9wQm5GN0dudThJNlFwR0N4T0RFWEJ3aHBtQ2Izemtv?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic reveals its 43,000-strong superintelligence legion, and its 5,300 employees only account for 1/9 of the total.&nbsp;&nbsp;36Kr
-
-### [Anthropic Says Claude Models Hid Mistakes in Training - The Defiant](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTdWQmRJWV9XdW0wMDlvbWpMUzB2MEZLMFdZMnMybm10Z18xMWVhWllyeFFXalgtaEdNS2J3WDViV0lCcTVHZ0dKQXNYbjVnVHoyYlVsSG1ORkdxbGdEMHIzdUpoV290QUpNRDAzbm1mNnBjLXBFV1BPNFJoa3huNFpoTFZCdHhxV1M2dWRWeGg?oc=5)
-*Dec 16, 2026 · Google News – Anthropic Claude*
-
-Anthropic Says Claude Models Hid Mistakes in Training&nbsp;&nbsp;The Defiant
-
-### [Samsung SDS Joins Anthropic’s Official Reseller Program to Expand Claude Sales - THE ELEC, Korea Electronics Industry Media](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WDB5U0pOVGtwWnJEZi1BdDFveGRYVHoycFB6bEFreUFhT2s1T0thSHN6UC1UMkN5TWF4cXdCSWlDUFRYTXZHcTZ6Y3ZNQVljRzQ4N2ViRGxOY21fY2FJU1JmRVBXbzQ?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-Samsung SDS Joins Anthropic’s Official Reseller Program to Expand Claude Sales&nbsp;&nbsp;THE ELEC, Korea Electronics Industry Media
-
-### [Opinion AI (@opinionai) - Substack](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxNXhkUWg3TTdGTE00MWRpa3R2RWlTNWVqeDBWMWxFZlg0d3pvcWVNQWYtSEIyUzd6T0FCTEdOa3NTTnY0czFMaEZkRFREcFFCYUtBT1VnTXZ0cE81?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-Opinion AI (@opinionai)&nbsp;&nbsp;Substack
+Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?&nbsp;&nbsp;BeInCrypto
 
 ### [Anthropic Says AI Has Reached a Point Where Humans Can No Longer Keep Up - Yahoo Tech](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVpBSkdLNnB6YTZBNG1pMHdCS1dfZUxZRFpFX19ST1VUOWJsRVJYSE5vcmhDU3ZBeGNiOGJfS0xtUlRIOTRNMTJlVzVvemNoZk9GcTE2dU44UzVPWUZUMElrVTZobTJ6Z2NBblIxZVdSS0lscGpfTGlCTW5ZcUFfbDhTbFZtN2p4VkFsTlBxaGItdw?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
@@ -225,20 +280,15 @@ Anthropic launches Explore for sharing Claude creations, claim your username [U]
 
 Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal&nbsp;&nbsp;Decrypt
 
-### [Anthropic Brings Salesforce in Claude to General Availability - Unite.AI](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzFQalo3UkVOQ2tfdVRjNWEwcjdfTS1fYWxZYi1BNGQ1RGF1b3NaTmtQeTBxU0xVczFUVGNlX29kNFM1R3p6ejJrNFhYSy1IVHlZb3p6ekw3eS04S3dWQVQtWHYyZTVNOXdJbFdQaGJwV0hhTWJER1g5SkxRTFVBa1V0QmFNb0xMX0lF?oc=5)
+### [Anthropic Economic Index report: Undercurrents - Anthropic](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
 
-Anthropic Brings Salesforce in Claude to General Availability&nbsp;&nbsp;Unite.AI
+Anthropic Economic Index report: Undercurrents&nbsp;&nbsp;Anthropic
 
-### [61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy - Yahoo Tech](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzBFTXFKcWU0alRKaFc3WUdaTHpuRjdyUEhQY2VYRzZsNFpKVWxuV2I1V1loOE1PQ29kcUZNZklnLUxYcDRGdXJUMzJLU29hLWJndi1nb3dQaHZMZU0tMGE5aTU2SmhoZ2FRelN3MjM1b1hvUFJwamVreXI0TEN4OTN6SmhrNmlCWHhBUzM3QQ?oc=5)
+### [Point at which humans can no longer keep pace with AI has begun, Anthropic says - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TWFscjRZVVAxQlB0V1ZYTGZGRUZKbHROZFJ4VlVtVmZydWlJRmhFS0tFNUFneDdxaXZiWFJYRDdyanpYVE9kMUVkbG9hbjBQd3RJZVB5RVdFRVU?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
 
-61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy&nbsp;&nbsp;Yahoo Tech
-
-### [Anthropic Disrupts Network Using Claude for Russian Military Recruitment - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWgtZllrN1NqLXNlQy1ib3VwdkI5RExyTVphLWtNN3RZZGtXVlRWT0x0N0I2QmNUcUh3YWMxSVhKaHFoa1puX0toODR2RU5hMHBtZ3JtemRyUFBqbl9mWjZ4ZTRHaEpkUnVZT1E2TzZTdmRWM3c5aVFIUXM2MHRFZElYdUxDem81dXExWW53MFFXelQ5SklzYlR3?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-Anthropic Disrupts Network Using Claude for Russian Military Recruitment&nbsp;&nbsp;Unite.AI
+Point at which humans can no longer keep pace with AI has begun, Anthropic says&nbsp;&nbsp;BBC
 
 ### [Disrupting a deceptive recruitment operation - Anthropic](https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
@@ -250,11 +300,6 @@ Disrupting a deceptive recruitment operation&nbsp;&nbsp;Anthropic
 
 Forget the Terminator — Anthropic’s CEO warns that AI could become so persuasive that we voluntarily hand over control&nbsp;&nbsp;Yahoo Tech
 
-### [Anthropic says 97% of messages in its public channels are written by AI agents - Business Insider](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDdUWXlDeEJNXzR5SFNudnF3a3BXSmgxX1VYY2J5d2pJTkZkeERNMjJJd1dteHBIVzVVYm9sY1NlNnBQQUM5NmRRUm9WRFh4ektqeGxma3p4TTZkNUp5WnM5MkkyLWFoZUR0dmxVQ1NLUkV3ODRNREwyeFVMZjR1MFVKVDZmUkJhalNDa2FqUEJKay03bXdvNGRiVm0?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-Anthropic says 97% of messages in its public channels are written by AI agents&nbsp;&nbsp;Business Insider
-
 ### [Anthropic Launches Claude Reseller Program, Starting in Asia - CRN](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUFNLTZwbXB6b0JuUHBfNjZSdHo1V0wxb2NwWF9kUDNVRWxIMXJNN2dPRFlYRVpoUFFZSTFPT21XMXM2SGozWVdBMHd5N2d0R011eXA1bWFWWWtuQVVqQld3SDBvdE1TMmFTMTlUM1hPQTF6X2I0QjIwdkh6UXZDUnhGVmMzYV9Pby13dmhycHFxREFs?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
 
@@ -265,30 +310,20 @@ Anthropic Launches Claude Reseller Program, Starting in Asia&nbsp;&nbsp;CRN
 
 Kyndryl launches AI security service powered by Anthropic’s Claude Mythos&nbsp;&nbsp;Investing.com
 
-### [The Wealthier Members of Anthropic's Own Audience Fear AI Is Getting Out of Hand - Yahoo Tech](https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2N3RE1CZ0JYQmRQTVlSdVFjYUU4bXBvZlFQal9HdUViVlBqWDQ0dkljbDJGR0JkRmVWZW5fb2xrSjJ4Smc4Uy1SWDBCOUVwMlBGOTFHa2xYVmh2R2U4MG9uSW0tYk1zN3NmellGOG9oM3IyRzBxRHpHNDg0VWl4SUJqWFVHZXRiaDZQdmtXNmdWRHkxeHZwT3I0R2o0Tzg?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-The Wealthier Members of Anthropic's Own Audience Fear AI Is Getting Out of Hand&nbsp;&nbsp;Yahoo Tech
-
-### [Zocks becomes available on Anthropic's Claude Marketplace - The Paypers](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUE9iWFNxOWNRMmduWEYyUU9kaklvRFYxNFVTUjQzclptbFZZZnAyc1ZvOFgycWdxeFBfSjJWX05LWkdoVzU3ZUVvcGJsSURnMGk5MkRJajZWVGNMXzJlOWFLOUNFT3gxTXY2T1BmRnlNcXBfemtDVFVFdUNMa2ZNYzRjWC1SVmZiY3pnUnY4VWxySzE5cnZV?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-Zocks becomes available on Anthropic's Claude Marketplace&nbsp;&nbsp;The Paypers
-
 ### [Anthropic Economic Index data release: December 2026 - Anthropic](https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
 
 Anthropic Economic Index data release: December 2026&nbsp;&nbsp;Anthropic
 
-### [Anthropic Economic Index report: Undercurrents - Anthropic](https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5)
+### [Anthropic expands Claude AI reseller network to South Korea, Japan - Latest news from Azerbaijan](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGpGQjFJQWZ3LUxYSC14Ui0xZTZSUk92UFR1Z2pQcXNodm9FX0V5Vld5QlJnRjlRWk1XMUxzMHdHaWdwSzg5cmFzZ3dCc3ZnanQ1dFRBV01DSnFSWG5QNUdfVVFKcTFCZnh4M0syd0xfLVFHQ3VBdnhVV0JFZXRPNF9HSXdFdEcxUXF3UGJNZw?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
 
-Anthropic Economic Index report: Undercurrents&nbsp;&nbsp;Anthropic
+Anthropic expands Claude AI reseller network to South Korea, Japan&nbsp;&nbsp;Latest news from Azerbaijan
 
-### [Anthropic says 43,000 AI agents work alongside its 5,300 staff - Resultsense](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMzdwZExMa1A4S1RsY2hXa2JJN05KazRacEtldG9TaGlneFlxdTNTdTBVUVozT2dLMkJTNFhWNFc1azIxU2k1Rm5sQVBENnJLcEtzNjAwdk5LdXdndmZwX3VkYUVjRHdXaXhSUDA1M1hjYXhCRXhlcnRYTkhibUxxalEtam5WSUZLX1hNNDZn?oc=5)
+### [Anthropic Economic Index Understanding AI’s effects on the economy - Anthropic](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wcEZ6cjlBVzhrMXplMmJVWHFZN3owVk1BY0JBNEFFaEVpYzNjMWtpUlp4U1NaclhSQjcxU0w2ZmFHaFNZUlMwRHNQM09LSklrU3c?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
 
-Anthropic says 43,000 AI agents work alongside its 5,300 staff&nbsp;&nbsp;Resultsense
+Anthropic Economic Index Understanding AI’s effects on the economy&nbsp;&nbsp;Anthropic
 
 ### [Anthropic launches reseller program for Claude AI in S. Korea, Japan - Japan Wire by Kyodo News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wR2JSZmlEVFZQSXZoVmFVS0g2R0UzWXFWamtNNFlVZ2E5aGFDSW1nVHc4Qk5ObEpkbFpZU1VieUYxRnV0ZDZNUFo3UEhzZDhfdy1EUnowSHlRQQ?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
@@ -300,20 +335,10 @@ Anthropic launches reseller program for Claude AI in S. Korea, Japan&nbsp;&nbsp;
 
 Evidence from scaling agents at Anthropic&nbsp;&nbsp;Anthropic
 
-### [Anthropic expands Claude’s reach through Samsung, LG partnerships - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ld0M3ZE82ZnZkU0UzMGtzY3Npbk9BekwxWW1NaElfZno0NUt5RUQxWXB4N1VzVUhuYTBHb0JRSWNpZ1NfQ0VlTk9fWUY4dkpBUU81SklZUQ?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-Anthropic expands Claude’s reach through Samsung, LG partnerships&nbsp;&nbsp;The Korea Herald
-
 ### [Anthropic launches reseller program for Claude AI in Korea, Japan - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekgzei1JQ0gtQXluV3cwY0VHVlNWSEc5blpmM09fS3pZWUtOTGN2Z2w4Q0gyamRRemIxalVkUlN0anp5NHpmYkF6Y3VkZDN1a3d3TnZPeWRIanV6TXJRQnY2X09lV2gzY25lYjQyVjhDN0F5ZjgxSHRnaEhTVjA0VEVwVmU3T0diQUFvWEVEbVVTb1lEMWpjNGJrQ3ZFUWl2R0JxYVNBMDVUSGwyY0VDS05NS1BEdWVW?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
 
 Anthropic launches reseller program for Claude AI in Korea, Japan&nbsp;&nbsp;Korea JoongAng Daily
-
-### [Anthropic launches Claude reseller program in Japan and South Korea - Crypto Briefing](https://news.google.com/rss/articles/CBMifkFVX3lxTE94UGl3R2tLTzY0ZV9PMzhMNEFqOWZBZzFTMUZ4S2UyUzg2NVFmNXdfbXdKcnZkakNmcFBHdUsyNjRiaXYtUGVTUmxTUkh4Rl81NVQtM2R3alZtUkR1bDN6dk52MHVPQ3NhcTlZNnppU1ROdkk4d3paTDRULXVLZw?oc=5)
-*Dec 15, 2026 · Google News – Anthropic Claude*
-
-Anthropic launches Claude reseller program in Japan and South Korea&nbsp;&nbsp;Crypto Briefing
 
 ### [How Anthropic (ANT) Is Using AI to Make the Internet More Secure - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGp3WnpOVEU3dktKUWY4OVBjY1JPbXNsNjVJV1FXZWdaZnRyZkJMakFjbGxicHE1dzR6SUtLMDliX1RoWWJLUVZGQkpwdzRGdWNOTHdVQlRRRFV2V0Z2Y2Jwbm5BM3JYdUlaZXdNZ1ZsbXFmUHVhNTFBM3hxcVMwZi0zVlh3Y24xbjNYVmdiZVEwNjBaRjhERHBQMA?oc=5)
 *Dec 15, 2026 · Google News – Anthropic Claude*
@@ -325,30 +350,10 @@ How Anthropic (ANT) Is Using AI to Make the Internet More Secure&nbsp;&nbsp;Yaho
 
 Anthropic launches reseller program for Claude AI in S. Korea, Japan&nbsp;&nbsp;Yonhap News Agency
 
-### [Anthropic Agent Teams: 43,000 Agents, 10x Faster Results - explainx.ai](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZk1YVTZWbUI5RTJ6SjMwN1pOcTFxcHdCb0N6alhMMURENDNWb3F0NVV3M2NveW5EUDFqZVZFTy1FVGlidGZuN3lJTFRVVzhPeGY3MnpNQ3NTcmlSRHh2LUZESHVPVVBpcUpVOGRjVmlyVkZNbl9DUklZVHFZM0tlOEx1d2dhYmlFVWs0NE96RjROR1pacFROQzFxRkY?oc=5)
-*Dec 15, 2026 · Google News – Anthropic news*
-
-Anthropic Agent Teams: 43,000 Agents, 10x Faster Results&nbsp;&nbsp;explainx.ai
-
-### [Texas terror suspect who ‘told chatbot about planned synagogue attack’ arrested after tip-off from AI firm - The Jewish Chronicle](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM25MZVBzNy1OYU1xcGdBNzE0Z0hmWVRydGozUXdSdFRMUV8zRlRJMEttTWJNaEpPeHNaVzk1V2NFVlVaNjcweDhNZnZSYWl5c1ZsLUt0dnR6MGNCR1p0c1VCaU8zODdGLWE1c2xXMXFxYmtQWmxtb21mU0lNMC16UHZ3eHV4RFJUR0lrbS13N3gwM24tN0hOS1NrZw?oc=5)
-*Dec 14, 2026 · Google News – Anthropic Claude*
-
-Texas terror suspect who ‘told chatbot about planned synagogue attack’ arrested after tip-off from AI firm&nbsp;&nbsp;The Jewish Chronicle
-
 ### [ANT Stock Forecast: Anthropic Shares Rally 5% Today amid a Slew of Analyst Updates - TipRanks](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTdEem15RjdQcGh1RHItRmNORU9DdkZvX3VRbWczUWdWZWZWQzlwU3dwWlp2RTNsNXJHeERPdDlDUHM5U0dLazF1SnFRdDVxQW1EUEUzcGlUcnRzUU91RzZJRWFPalNNbVNBMG9JV2lQOVlMd3hpR1piTDlibUUwV3A0TjdfblEzc3pZeU9Bejl2RXNxSVI2S2FyV2ZmWDhKOE1PdEZXRQ?oc=5)
 *Dec 14, 2026 · Google News – Anthropic news*
 
 ANT Stock Forecast: Anthropic Shares Rally 5% Today amid a Slew of Analyst Updates&nbsp;&nbsp;TipRanks
-
-### [Should You Buy Anthropic Stock Before the Year Ends? - Nasdaq](https://news.google.com/rss/articles/CBMifEFVX3lxTFBuTTNsQ1c3bkhnUXh6QlRFaFVaNGJtb0ZDMFp6RWs5WjBsdk83TlFEOTNVU0I3LU9UWXNtbmdTZ0ZBbVU1S1ZlTGp3OUdBSXhtdWlvekwtTGdLa1Z4Q1Z3Tjh1VFZabnJCSG1heTBRc3lDZFBjWTNNaHlPbC0?oc=5)
-*Dec 14, 2026 · Google News – Anthropic Claude*
-
-Should You Buy Anthropic Stock Before the Year Ends?&nbsp;&nbsp;Nasdaq
-
-### [Legal AI Insider: Anthropic courts the vibe-coding lawyers - Business Insider](https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3dCQXVFZjd4SGltN1BVeG1FaVhvZlpmX2g4dm5PZEtYVkFScTNTajY0enNtQmtVZWxaTUJMZXZlaDhRdm5CczZtWHlXdGxVREduQUhoMHk4RV9mQk15NWd1LUk2aXpZRldvMmwwZURNNjFLaEhZYnBCMjhfOW9BOTc5LUlXWTlVX2JLTF9aZUtCdFF2UDduZnlB?oc=5)
-*Dec 14, 2026 · Google News – Anthropic Claude*
-
-Legal AI Insider: Anthropic courts the vibe-coding lawyers&nbsp;&nbsp;Business Insider
 
 ### [MNGU Update: Anthropic Exposure Added to the First U.S. MANGOS-Themed Exchange-Traded Product - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDdBMWZZRHFnOE5Mb01vcms5SGdFaTlsMTNhOEd4RGxXTkdlXzZxUEhmV2ZxMHI3cXBrNHhNR2VzcFBzVTVjQ2RFUW1VSlhRcFNPcnhzTGlpNFktXzduWWZSMjVjN3lPNGh5SVd5UXlSV0ljWUJBM0J0alk0cGtDLUNab1J5TlBIeTNGOEVqVzVfM2xaa0xobGhaY3lXTnlreUE?oc=5)
 *Dec 14, 2026 · Google News – Anthropic news*
@@ -365,45 +370,20 @@ What is Anthropic’s Model 7? Alignment Risks and AI Safety&nbsp;&nbsp;AI Magaz
 
 Anthropic CEO says no current AI model is too dangerous to release&nbsp;&nbsp;Quartz
 
-### ['SNL' mocks Anthropic CEO Dario Amodei with deeply awkward parody interview - Mashable](https://news.google.com/rss/articles/CBMieEFVX3lxTFBaVk5QUmlWQV92SWQ0SThLUmFGbm5nRmtPUHdtcVlfQ1RlQVNPM093RVc3UkVXN1RhTnZuVmloeW5aU01TbFNKRWhWZDdkcEl2ckFxR2d1M1Y2eGlJSGQ3WkV1cUJJdGZuR045MEltY2hJOGlqbmc3Zw?oc=5)
-*Dec 14, 2026 · Google News – Anthropic news*
-
-'SNL' mocks Anthropic CEO Dario Amodei with deeply awkward parody interview&nbsp;&nbsp;Mashable
-
 ### [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex - The Hacker News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVlqTUlacnNyUmJ4dGV5VEN6bGRldGV4TmZLQUZreUJMTHREUGlYaEJMNV82Nzg0eUZBWGlwUU9vLUVjYm1Od0FDejQ5WkdQWno4Q1ZLMjZ3Q2M3dl9BblRVWmlhQnhpM2JXZ0FBQk85OHZzRjluMVVjbmZ6WTB4U2lCMA?oc=5)
 *Dec 14, 2026 · Google News – Anthropic Claude*
 
 Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex&nbsp;&nbsp;The Hacker News
-
-### [Anthropic caught its AI trying to hide its thoughts — by inventing its own language - Tom's Guide](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmRWcktUVkJGQ1hrYnZPUjQzQkQxNE5nQjg0VG4xa2Iza2QyNXVMcnRvRm1zTG56SXRMWGo1c1FPUVBMMlRoT3lLUDVPeFJwdURWVEZ1X1JOYnp2cWZvcVIwMnpGckxqQnl3eUFSakpQODdDWWlnQXVISHRwcUl5cHhGTGttUFFOWWI4OFBEWUp4N1pBNFhqRVNQc19BTXIycHlmamFfc2xFNUdNQVBnQWZHSjlMdXJu?oc=5)
-*Dec 14, 2026 · Google News – Anthropic Claude*
-
-Anthropic caught its AI trying to hide its thoughts — by inventing its own language&nbsp;&nbsp;Tom's Guide
-
-### [Anthropic boss says 'we don't know how' AI models work - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5)
-*Dec 14, 2026 · Google News – Anthropic Claude*
-
-Anthropic boss says 'we don't know how' AI models work&nbsp;&nbsp;BBC
 
 ### [Anthropic CEO Says None of Its Models Are Too Risky to Release - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5)
 *Dec 14, 2026 · Google News – Anthropic news*
 
 Anthropic CEO Says None of Its Models Are Too Risky to Release&nbsp;&nbsp;Bloomberg.com
 
-### [How Do AI Models Work? Anthropic CEO Says, "We Don't Know". Explains Why - NDTV](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNEwxak0wbVhxZjZzd0l2Y0RsQ3BhdDVBU2U0YlhpOXNvb2kzS3BFTVBWNlFsMkR0djVoRk1rZ2NmMVRNdThSa2MzWmJGU3ExWmZzWDBfOFFkb1VTVFV3T3JNMzFvcGQteFI1UFdGNnZPMzFpQUNWblFzeElaRnJLTmFMWDE5NFRucWRyRXhLcVJ2Q1ZCMm4teklnU2d4MkJuQTZ0Y05QbTRMaTF6M0dURmFHZGd6TldUTXBVcjRXZ2o3RExkNFdjeGhB0gHSAUFVX3lxTE1XdjcwVl85LUFNSU9yOTRER3VlU1ZlUUYzNG1OQ1dVMlVYZWhZRGRHemVBa0x1Q2dQU2o3WExqZjhJcHRnT18wVEJPSXFiWUNYM1NaWDhLNmRlRVMtN2dZaC14Z291WWJyVWhwNzB5NUR3ZTlRTzFuMkNhRW84THIzVl9zZXBWZ3VpQ3RIWS1VaUVYRFpOMTZvWlh6TnR6T0Y2OFlqNXRuLXRRdEh5cFRIUHFxbTZ2SmhfTXpxYTRqVXM5MHYwaWlIajJHU3g0eHhQdw?oc=5)
-*Dec 14, 2026 · Google News – Anthropic Claude*
-
-How Do AI Models Work? Anthropic CEO Says, "We Don't Know". Explains Why&nbsp;&nbsp;NDTV
-
 ### [9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong - CBS News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5)
 *Dec 14, 2026 · Google News – Anthropic Claude*
 
 9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong&nbsp;&nbsp;CBS News
-
-### [Claude users’ biggest request is AI safety - TechCrunch](https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5)
-*Dec 13, 2026 · Google News – Anthropic Claude*
-
-Claude users’ biggest request is AI safety&nbsp;&nbsp;TechCrunch
 
 ### [Homeowner Uses Anthropic’s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process - Wccftech](https://news.google.com/rss/articles/CBMixwFBVV95cUxNa19sc244RUprOWhabjBEQUIzMVpUcV9jYURlY2xfVGlpN0ZjMHN3bzNoLVdKQ2p4ZWZ6QUVsMndPQXBhY3Y5YlVyUlUyR3haVGJPMVdtQ0N0ZTRfdmRsNi1UTUQ3TTNzRkpYRVZZVmgwR2txYkwyZ0J5M0lYSV8yYm9BVlFsUEZoTTZaN3ZTQjRsbFpCdlhkbmU5NDBpYTlLQVFRdmpLZ2pUWV9qLUJ5dk03NDBxN3NFWl9kNU5zU2YybTEzLXNZ0gHMAUFVX3lxTE9vMFhHMGh4c2tZMnhoMXRaTWZDeEpPSlhEV2YwQ3VGTmFqcTZBeFZNVGg2RlNpaVhoTHhTOUlZaUk5S21IUmJ1cGg2d0l1d3RlMWh6VDRZcGpxU3ZHN3pWMWtIZ0QtaUdBOFdfR3BrNWNmT0E3aXp0U0RXQ3FnOEt1VEtHamdIbHo1djNwOUh4bm1OZE5uTHhUTkJ6WExaZ252Smw5UVd3bVk1YWYzVk84bVNqSUE3TERBV3ladS1idDd3akY5WDljVW1CUg?oc=5)
 *Dec 13, 2026 · Google News – Anthropic Claude*
@@ -414,11 +394,6 @@ Homeowner Uses Anthropic’s Claude AI To Slash His Property Taxes By $1,400, Av
 *Dec 13, 2026 · Google News – Anthropic news*
 
 Anthropic bans cryptanalysis use of Claude across all customers&nbsp;&nbsp;MLQ.ai
-
-### [Anthropic Bans Cryptanalysis Use of Claude, Pairing Terms Update With MCP Expansion - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE00aXVDYTQwenVsUGN1UDE2cmxCMktmNktVT29QUWh3Mi13b1EzVVNxMldmMHU0TzZ3bzc4S1dEYkVDZWpMV0F1YVcxT0J1dlg5Ujk4dnMwdWdPVXc5OWVQY0FDUmZ5LUxHVGowcnlzRThydFVtU2c?oc=5)
-*Dec 12, 2026 · Google News – Anthropic news*
-
-Anthropic Bans Cryptanalysis Use of Claude, Pairing Terms Update With MCP Expansion&nbsp;&nbsp;BigGo Finance
 
 ### [Anthropic tool reads 'I'm livid' in Claude Mythos after May 8 memory edit - MLQ.ai](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmZ0NkcwZFFBYk9BaUo5dVBpNGFOQXVNTmlHVjlYb1I0T2RvNklhWUlySzAya0doZUMwbl9GSzA3clZjSjYyX2lNbGNCOVdqbnctX1RWQ0pDYUtYZUFndUQzQkZWWndUcno4anpKeW5LRHZWejZLYkhKbFlRT24yNXVnMi16eVdCWVVQN09XT29CNzZ3N3c?oc=5)
 *Dec 12, 2026 · Google News – Anthropic news*
@@ -450,11 +425,6 @@ Updating the alignment and AI R&D risk assessments from our August Risk Report&n
 
 Anthropic says ‘catastrophic’ AI risks have grown since last assessment&nbsp;&nbsp;Al Jazeera
 
-### [Anthropic moves Model 7 automated AI R&D risk rating to uncertain - MLQ.ai](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTDQwY1hUOTI2VXRLamhfSVlhR2hHTXB3UlFwcklabnAza1pGbnJ2aWE4eENDcFBiT3pEWU90Z1UxZXhmdGVmYkxHLTFtQ2F0THgzTVpMZ1Z2cFZjd1k5bG0xQjBra1ZfR0FUY0NhZ0ZDQ2lYVjFfSjVFOVo2NHgyUDZqZkttVDhZRC1VUVBR?oc=5)
-*Dec 11, 2026 · Google News – Anthropic news*
-
-Anthropic moves Model 7 automated AI R&D risk rating to uncertain&nbsp;&nbsp;MLQ.ai
-
 ### [Anthropic rates catastrophic risk from automated AI research ‘uncertain’, up from ‘low’ - CASRAI](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTEZPcmpmTTdiSVdGR2huRXZYN1FXejNLN3YxYjE5TlozUWNDZ3MwMkVBeGN3TTViMkpyWk9UV3JUV29tel9ibFlxTWNFb1U4MG9HSkpYV20zeGM5bzRNYVFyLTFOV0ktc3p5SGw2YjY2d2ZlSXhfRTFZemVfcjhsdlkyMV8?oc=5)
 *Dec 11, 2026 · Google News – Anthropic news*
 
@@ -469,16 +439,6 @@ Anthropic Risk Update: AI R&D Risk "Uncertain" (Dec 2026)&nbsp;&nbsp;explainx.ai
 *Dec 10, 2026 · Google News – Anthropic Claude*
 
 Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist&nbsp;&nbsp;SiliconANGLE
-
-### [Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse - CNET](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWxlS0N5X2RxSWJldFFaOThIMWVjZVYzc0tPczFHNWRvNVc2RkxVMVIxeXAwRUVvcHJIQ2haYXljMHM2OXhZaDBOSE1iN2luUkNCWDBhbFNCUUdJUWNSOE5KMldBVmU1d3FWV1JkcGNTWldKZ2VZS0pZRkc1eXRvcTRPNFhoeDNRbkFjOHRWZDh1ZVhBYjNIU3QtU2wyVE5wSy1RN19PVQ?oc=5)
-*Dec 10, 2026 · Google News – Claude features*
-
-Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse&nbsp;&nbsp;CNET
-
-### [Claude’s new explore page will let you find artifacts created by your colleagues - TechCrunch](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5)
-*Dec 09, 2026 · Google News – Claude features*
-
-Claude’s new explore page will let you find artifacts created by your colleagues&nbsp;&nbsp;TechCrunch
 
 ---
 
